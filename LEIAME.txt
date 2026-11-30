@@ -1,0 +1,97 @@
+﻿KNIGHTS OF THE ROUND (ARCADE, CAPCOM, 1991) - TRADUÇÃO PARA PORTUGUÊS DO BRASIL
+Versão beta 1
+
+Tradução e hacking: anondaniel
+
+
+ESTADO
+------
+beta 1. Testado no FinalBurn Neo no PC, com progressão assistida pelas sete fases. Ainda não foi homologado em partida normal.
+
+
+O QUE FOI TRADUZIDO
+-------------------
+- Diálogos, instruções, seleção, HUD e nomes de inimigos.
+- Títulos de fases e golpes, resultados e menu de serviço.
+- Narrativa final e créditos.
+- Logo em português na tela de título e rodapé de versão brasileira.
+- Acentos nas fontes e nos letreiros.
+
+
+LIMITAÇÕES E PENDÊNCIAS
+-----------------------
+- RANKING e nomes próprios foram mantidos.
+- O aviso DEPRESSA foi alterado, mas ainda não foi visto disparando em partida.
+- Nomes das fases 3 a 7 no mapa ainda não conferidos em tela.
+- Textos exclusivos da região japonesa ficaram de fora.
+
+
+QUAL ARQUIVO USAR
+-----------------
+Conjunto "knights" (arcade CPS-1 World 911127; não é a versão de SNES).
+Os patches mudam os arquivos abaixo. Os demais continuam iguais.
+
+kr-1m.4a  (524288 bytes)
+  original CRC32 F095BE2D  SHA-1 0427D1574062F277A9D04440019D5638B05DE561
+  depois   CRC32 D1A5658A  SHA-1 1BB4D8EF5317F7F5912F29906217159EF08A0AAD
+
+kr-2m.8a  (524288 bytes)
+  original CRC32 0200BC3D  SHA-1 C900B1BE2B4E49B951E5C1E3FD1E19D21B82986E
+  depois   CRC32 019E4029  SHA-1 0DD5978FA076BE935A4C5D18B704A80FCA378AE5
+
+kr-3m.6a  (524288 bytes)
+  original CRC32 179DFD96  SHA-1 B1844E69DA7AB13474DA569978D5B47DEB8EB2BE
+  depois   CRC32 54ED7DEC  SHA-1 025609C7D23AD22E7041B201EF05C36E9C421F82
+
+kr-4m.10a  (524288 bytes)
+  original CRC32 0BB2B4E7  SHA-1 983B800925D58E4AEB4E5105F93ED5FAF66D009C
+  depois   CRC32 37699735  SHA-1 D0932D696681599B5D046199D0319F31BFDACA96
+
+kr-5m.3a  (524288 bytes)
+  original CRC32 9E36C1A4  SHA-1 772DAAE74E119371DFB76FDE9775BDA78A8BA125
+  depois   CRC32 BEF3A088  SHA-1 D9543685F059A0803FC6FBF8AF585C62BE695CC1
+
+kr-6m.7a  (524288 bytes)
+  original CRC32 1F4298D2  SHA-1 4B162A7F649B0BCD676F8CA0C5EEE9A1250D6452
+  depois   CRC32 7E0EEA4C  SHA-1 83D92D7F64808A41D06EEBADFAD508B0F8DD802A
+
+kr-7m.5a  (524288 bytes)
+  original CRC32 C5832CAE  SHA-1 A188CF401CD3A2909B377D3059F14D22EC3B0643
+  depois   CRC32 868F70AD  SHA-1 CEDDCD0A2CA7B0AA7451EE4ABBB730031E3103C7
+
+kr-8m.9a  (524288 bytes)
+  original CRC32 37FA8751  SHA-1 B88B39D1F08621F15A5620095AEF998346FA9891
+  depois   CRC32 413DD96F  SHA-1 B1605820C159A95C16EDD2718152761B7F8611CA
+
+kr_23e.8f  (524288 bytes)
+  original CRC32 1B3997EB  SHA-1 724B68EFF319FCDF0DD3BC1EB6662996C1F6ECD9
+  depois   CRC32 05592F9D  SHA-1 EFC018DD282B6933A4C1830EF1E34E0A7E104D94
+
+
+COMO APLICAR
+------------
+1. Descompacte o seu knights.zip original numa pasta.
+2. Aplique em cada arquivo da lista o patch de mesmo nome que está em patch\.
+   Use o .bps (confere o original) ou o .ips, nunca os dois no mesmo arquivo.
+   Ferramentas: Floating IPS ou ROM Patcher JS.
+3. Confira o CRC32 de cada arquivo com a tabela acima.
+
+
+COMO JOGAR
+----------
+FinalBurn Neo (RetroArch, PC ou Switch):
+- Deixe o knights.zip ORIGINAL na sua pasta de jogos.
+- Crie um knights.zip só com os arquivos que o patch mudou e coloque em
+  system/fbneo/patched/ (no Switch: /retroarch/cores/system/fbneo/patched/).
+- Deixe ligada a opção "Allow patched romsets" e abra o zip original.
+
+MAME:
+- Compacte todos os arquivos (originais e alterados, sem pasta dentro do zip)
+  como knights.zip. O MAME avisa que o checksum é diferente; é esperado.
+
+
+CRÉDITOS
+--------
+tradução e hacking: anondaniel. Os nomes das fases e parte do vocabulário seguem a tradução de SNES "Cavaleiros da Távola Redonda", do Denim (2010). Arte do logo gerada com IA (Gemini) e adaptada ao jogo. Jogo original: Capcom.
+
+Este pacote não contém a ROM.
