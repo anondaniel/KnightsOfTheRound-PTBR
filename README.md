@@ -1,5 +1,7 @@
 # Knights of the Round (arcade, Capcom, 1991): tradução PT-BR (beta 1)
 
+> Todas as minhas traduções PT-BR: **[anondaniel.github.io](https://anondaniel.github.io)**
+
 Tradução para português brasileiro de **Knights of the Round** (fliperama CPS-1, Capcom, 1991), com Arthur, Lancelot e Perceval.
 
 ![telas](imagens/mosaico.png)
